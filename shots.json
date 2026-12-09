@@ -1,0 +1,91 @@
+{
+ "duration_s": 65.735,
+ "flash": [
+  120,
+  124
+ ],
+ "fps": 30,
+ "note": "1 hook whirlpool swallows rig/barge, 2 setting shallow lake fisherman island, 3 salt caverns miners pillars, 4 Texaco rig above caverns, 5 cross-section drill stuck breaks through, 6 torrent dissolves pillars, 7 luckily electrician alarm unluckily draining, 8 orderly elevator escape, 9 whirlpool platform eleven barges, 10 tug trees land taken, 11 seven flee fisherman races ashore, 12 bathtub plug analogy, 13 canal reversed, 14 tallest waterfall, 15 geysers nobody died golden, 16 barges pop up refilled golden",
+ "shots": [
+  {
+   "id": 1,
+   "a": 0,
+   "b": 120
+  },
+  {
+   "id": 2,
+   "a": 120,
+   "b": 267
+  },
+  {
+   "id": 3,
+   "a": 267,
+   "b": 386
+  },
+  {
+   "id": 4,
+   "a": 386,
+   "b": 500
+  },
+  {
+   "id": 5,
+   "a": 500,
+   "b": 601
+  },
+  {
+   "id": 6,
+   "a": 601,
+   "b": 708
+  },
+  {
+   "id": 7,
+   "a": 708,
+   "b": 843
+  },
+  {
+   "id": 8,
+   "a": 843,
+   "b": 950
+  },
+  {
+   "id": 9,
+   "a": 950,
+   "b": 1067
+  },
+  {
+   "id": 10,
+   "a": 1067,
+   "b": 1162
+  },
+  {
+   "id": 11,
+   "a": 1162,
+   "b": 1276
+  },
+  {
+   "id": 12,
+   "a": 1276,
+   "b": 1370
+  },
+  {
+   "id": 13,
+   "a": 1370,
+   "b": 1484
+  },
+  {
+   "id": 14,
+   "a": 1484,
+   "b": 1603
+  },
+  {
+   "id": 15,
+   "a": 1603,
+   "b": 1747
+  },
+  {
+   "id": 16,
+   "a": 1747,
+   "b": 1972
+  }
+ ]
+}

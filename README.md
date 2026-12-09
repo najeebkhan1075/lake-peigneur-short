@@ -1,0 +1,4 @@
+# Lake Peigneur short
+Queue 5 #19 cartoon 3D short: Lake Peigneur (1980) — Texaco drill pierced the Diamond Crystal salt mine under a 10 ft Louisiana lake, whirlpool drained it swallowing rig, 11 barges, tug, trees and 65 acres, all 55 miners + 7 rig crew + fisherman escaped, Delcambre Canal reversed into a 164 ft waterfall, 400 ft geysers, nobody died, nine barges popped back up, lake refilled saltier and 200 ft deep. Bathtub-plug analogy.
+Composition PeigneurShort, 1972 frames, 30 fps, 2K 1440x2560 final.
+Workflow: ~/workspace/lake-peigneur-workflow-render.yml (add via GitHub web UI, trigger, watchman). 20 chunks, env-mode CHUNK_START/CHUNK_END/SCALE=1.3333, %05d.jpeg stitch, -framerate 30 before -i, explicit maps, no -shortest, exact frame verify, Release v1.0 on finish. GitHub is the render platform. Repo najeebkhan1075/lake-peigneur-short (no workflow files in repo push).

@@ -1,0 +1,1057 @@
+[
+ {
+  "word": "A",
+  "start": 0.0,
+  "end": 0.091
+ },
+ {
+  "word": "drill",
+  "start": 0.131,
+  "end": 0.406
+ },
+ {
+  "word": "poked",
+  "start": 0.446,
+  "end": 0.72
+ },
+ {
+  "word": "one",
+  "start": 0.76,
+  "end": 0.942
+ },
+ {
+  "word": "tiny",
+  "start": 0.982,
+  "end": 1.211
+ },
+ {
+  "word": "hole,",
+  "start": 1.251,
+  "end": 1.525
+ },
+ {
+  "word": "and",
+  "start": 1.565,
+  "end": 1.748
+ },
+ {
+  "word": "an",
+  "start": 1.788,
+  "end": 1.925
+ },
+ {
+  "word": "entire",
+  "start": 1.965,
+  "end": 2.285
+ },
+ {
+  "word": "Louisiana",
+  "start": 2.325,
+  "end": 2.782
+ },
+ {
+  "word": "lake",
+  "start": 2.822,
+  "end": 3.05
+ },
+ {
+  "word": "vanished",
+  "start": 3.09,
+  "end": 3.501
+ },
+ {
+  "word": "down",
+  "start": 3.541,
+  "end": 3.77
+ },
+ {
+  "word": "it.",
+  "start": 3.81,
+  "end": 3.993
+ },
+ {
+  "word": "On",
+  "start": 3.993,
+  "end": 4.109
+ },
+ {
+  "word": "the",
+  "start": 4.149,
+  "end": 4.304
+ },
+ {
+  "word": "twentieth",
+  "start": 4.344,
+  "end": 4.732
+ },
+ {
+  "word": "of",
+  "start": 4.772,
+  "end": 4.889
+ },
+ {
+  "word": "November,",
+  "start": 4.929,
+  "end": 5.317
+ },
+ {
+  "word": "nineteen",
+  "start": 5.357,
+  "end": 5.706
+ },
+ {
+  "word": "eighty,",
+  "start": 5.746,
+  "end": 6.056
+ },
+ {
+  "word": "Lake",
+  "start": 6.096,
+  "end": 6.29
+ },
+ {
+  "word": "Peigneur",
+  "start": 6.33,
+  "end": 6.68
+ },
+ {
+  "word": "was",
+  "start": 6.72,
+  "end": 6.875
+ },
+ {
+  "word": "shallow,",
+  "start": 6.915,
+  "end": 7.264
+ },
+ {
+  "word": "freshwater,",
+  "start": 7.304,
+  "end": 7.77
+ },
+ {
+  "word": "and",
+  "start": 7.81,
+  "end": 7.965
+ },
+ {
+  "word": "only",
+  "start": 8.005,
+  "end": 8.199
+ },
+ {
+  "word": "ten",
+  "start": 8.239,
+  "end": 8.394
+ },
+ {
+  "word": "feet",
+  "start": 8.434,
+  "end": 8.628
+ },
+ {
+  "word": "deep.",
+  "start": 8.668,
+  "end": 8.901
+ },
+ {
+  "word": "Beneath",
+  "start": 8.901,
+  "end": 9.237
+ },
+ {
+  "word": "it,",
+  "start": 9.277,
+  "end": 9.445
+ },
+ {
+  "word": "miners",
+  "start": 9.485,
+  "end": 9.779
+ },
+ {
+  "word": "had",
+  "start": 9.819,
+  "end": 9.987
+ },
+ {
+  "word": "carved",
+  "start": 10.027,
+  "end": 10.321
+ },
+ {
+  "word": "huge",
+  "start": 10.361,
+  "end": 10.571
+ },
+ {
+  "word": "salt",
+  "start": 10.611,
+  "end": 10.82
+ },
+ {
+  "word": "caverns,",
+  "start": 10.86,
+  "end": 11.238
+ },
+ {
+  "word": "thirteen",
+  "start": 11.278,
+  "end": 11.656
+ },
+ {
+  "word": "hundred",
+  "start": 11.696,
+  "end": 12.032
+ },
+ {
+  "word": "feet",
+  "start": 12.072,
+  "end": 12.282
+ },
+ {
+  "word": "underground.",
+  "start": 12.322,
+  "end": 12.868
+ },
+ {
+  "word": "A",
+  "start": 12.868,
+  "end": 12.949
+ },
+ {
+  "word": "Texaco",
+  "start": 12.989,
+  "end": 13.275
+ },
+ {
+  "word": "rig",
+  "start": 13.315,
+  "end": 13.478
+ },
+ {
+  "word": "was",
+  "start": 13.518,
+  "end": 13.681
+ },
+ {
+  "word": "hunting",
+  "start": 13.721,
+  "end": 14.047
+ },
+ {
+  "word": "oil",
+  "start": 14.087,
+  "end": 14.25
+ },
+ {
+  "word": "beside",
+  "start": 14.29,
+  "end": 14.576
+ },
+ {
+  "word": "Jefferson",
+  "start": 14.616,
+  "end": 15.024
+ },
+ {
+  "word": "Island,",
+  "start": 15.064,
+  "end": 15.39
+ },
+ {
+  "word": "right",
+  "start": 15.43,
+  "end": 15.674
+ },
+ {
+  "word": "above",
+  "start": 15.714,
+  "end": 15.959
+ },
+ {
+  "word": "those",
+  "start": 15.999,
+  "end": 16.244
+ },
+ {
+  "word": "caverns.",
+  "start": 16.284,
+  "end": 16.651
+ },
+ {
+  "word": "Its",
+  "start": 16.651,
+  "end": 16.81
+ },
+ {
+  "word": "fourteen-inch",
+  "start": 16.85,
+  "end": 17.409
+ },
+ {
+  "word": "drill",
+  "start": 17.449,
+  "end": 17.688
+ },
+ {
+  "word": "stuck,",
+  "start": 17.728,
+  "end": 18.007
+ },
+ {
+  "word": "then",
+  "start": 18.047,
+  "end": 18.246
+ },
+ {
+  "word": "broke",
+  "start": 18.286,
+  "end": 18.526
+ },
+ {
+  "word": "through",
+  "start": 18.566,
+  "end": 18.885
+ },
+ {
+  "word": "into",
+  "start": 18.925,
+  "end": 19.124
+ },
+ {
+  "word": "an",
+  "start": 19.164,
+  "end": 19.284
+ },
+ {
+  "word": "old",
+  "start": 19.324,
+  "end": 19.483
+ },
+ {
+  "word": "mine",
+  "start": 19.523,
+  "end": 19.722
+ },
+ {
+  "word": "level.",
+  "start": 19.762,
+  "end": 20.042
+ },
+ {
+  "word": "Fresh",
+  "start": 20.042,
+  "end": 20.284
+ },
+ {
+  "word": "water",
+  "start": 20.324,
+  "end": 20.566
+ },
+ {
+  "word": "rushed",
+  "start": 20.606,
+  "end": 20.888
+ },
+ {
+  "word": "in,",
+  "start": 20.928,
+  "end": 21.09
+ },
+ {
+  "word": "dissolving",
+  "start": 21.13,
+  "end": 21.574
+ },
+ {
+  "word": "salt",
+  "start": 21.614,
+  "end": 21.816
+ },
+ {
+  "word": "pillars",
+  "start": 21.856,
+  "end": 22.178
+ },
+ {
+  "word": "and",
+  "start": 22.218,
+  "end": 22.38
+ },
+ {
+  "word": "widening",
+  "start": 22.42,
+  "end": 22.783
+ },
+ {
+  "word": "the",
+  "start": 22.823,
+  "end": 22.985
+ },
+ {
+  "word": "hole",
+  "start": 23.025,
+  "end": 23.226
+ },
+ {
+  "word": "hourly.",
+  "start": 23.266,
+  "end": 23.589
+ },
+ {
+  "word": "Luckily,",
+  "start": 23.589,
+  "end": 23.965
+ },
+ {
+  "word": "an",
+  "start": 24.005,
+  "end": 24.13
+ },
+ {
+  "word": "electrician",
+  "start": 24.17,
+  "end": 24.672
+ },
+ {
+  "word": "spotted",
+  "start": 24.712,
+  "end": 25.046
+ },
+ {
+  "word": "the",
+  "start": 25.086,
+  "end": 25.253
+ },
+ {
+  "word": "torrent",
+  "start": 25.293,
+  "end": 25.627
+ },
+ {
+  "word": "below.",
+  "start": 25.667,
+  "end": 25.959
+ },
+ {
+  "word": "Unluckily,",
+  "start": 25.959,
+  "end": 26.478
+ },
+ {
+  "word": "the",
+  "start": 26.518,
+  "end": 26.707
+ },
+ {
+  "word": "lake",
+  "start": 26.747,
+  "end": 26.983
+ },
+ {
+  "word": "was",
+  "start": 27.023,
+  "end": 27.212
+ },
+ {
+  "word": "draining",
+  "start": 27.252,
+  "end": 27.676
+ },
+ {
+  "word": "itself.",
+  "start": 27.716,
+  "end": 28.094
+ },
+ {
+  "word": "All",
+  "start": 28.094,
+  "end": 28.263
+ },
+ {
+  "word": "fifty-five",
+  "start": 28.303,
+  "end": 28.769
+ },
+ {
+  "word": "miners",
+  "start": 28.809,
+  "end": 29.105
+ },
+ {
+  "word": "escaped",
+  "start": 29.145,
+  "end": 29.483
+ },
+ {
+  "word": "through",
+  "start": 29.523,
+  "end": 29.862
+ },
+ {
+  "word": "the",
+  "start": 29.902,
+  "end": 30.071
+ },
+ {
+  "word": "only",
+  "start": 30.111,
+  "end": 30.323
+ },
+ {
+  "word": "elevator,",
+  "start": 30.363,
+  "end": 30.786
+ },
+ {
+  "word": "calmly,",
+  "start": 30.826,
+  "end": 31.165
+ },
+ {
+  "word": "in",
+  "start": 31.205,
+  "end": 31.332
+ },
+ {
+  "word": "turns.",
+  "start": 31.372,
+  "end": 31.668
+ },
+ {
+  "word": "Above,",
+  "start": 31.668,
+  "end": 31.979
+ },
+ {
+  "word": "a",
+  "start": 32.019,
+  "end": 32.108
+ },
+ {
+  "word": "whirlpool",
+  "start": 32.148,
+  "end": 32.593
+ },
+ {
+  "word": "opened,",
+  "start": 32.633,
+  "end": 32.989
+ },
+ {
+  "word": "swallowing",
+  "start": 33.029,
+  "end": 33.518
+ },
+ {
+  "word": "the",
+  "start": 33.558,
+  "end": 33.736
+ },
+ {
+  "word": "drilling",
+  "start": 33.776,
+  "end": 34.176
+ },
+ {
+  "word": "platform",
+  "start": 34.216,
+  "end": 34.617
+ },
+ {
+  "word": "and",
+  "start": 34.657,
+  "end": 34.835
+ },
+ {
+  "word": "eleven",
+  "start": 34.875,
+  "end": 35.186
+ },
+ {
+  "word": "barges.",
+  "start": 35.226,
+  "end": 35.582
+ },
+ {
+  "word": "It",
+  "start": 35.582,
+  "end": 35.72
+ },
+ {
+  "word": "took",
+  "start": 35.76,
+  "end": 35.989
+ },
+ {
+  "word": "a",
+  "start": 36.029,
+  "end": 36.121
+ },
+ {
+  "word": "tugboat,",
+  "start": 36.161,
+  "end": 36.574
+ },
+ {
+  "word": "trees,",
+  "start": 36.614,
+  "end": 36.936
+ },
+ {
+  "word": "and",
+  "start": 36.976,
+  "end": 37.159
+ },
+ {
+  "word": "sixty-five",
+  "start": 37.199,
+  "end": 37.705
+ },
+ {
+  "word": "acres",
+  "start": 37.745,
+  "end": 38.02
+ },
+ {
+  "word": "of",
+  "start": 38.06,
+  "end": 38.198
+ },
+ {
+  "word": "land",
+  "start": 38.238,
+  "end": 38.467
+ },
+ {
+  "word": "too.",
+  "start": 38.507,
+  "end": 38.737
+ },
+ {
+  "word": "Seven",
+  "start": 38.737,
+  "end": 39.061
+ },
+ {
+  "word": "rig",
+  "start": 39.101,
+  "end": 39.316
+ },
+ {
+  "word": "workers",
+  "start": 39.356,
+  "end": 39.787
+ },
+ {
+  "word": "fled",
+  "start": 39.827,
+  "end": 40.097
+ },
+ {
+  "word": "in",
+  "start": 40.137,
+  "end": 40.299
+ },
+ {
+  "word": "time.",
+  "start": 40.339,
+  "end": 40.662
+ },
+ {
+  "word": "A",
+  "start": 40.662,
+  "end": 40.758
+ },
+ {
+  "word": "fisherman",
+  "start": 40.798,
+  "end": 41.276
+ },
+ {
+  "word": "raced",
+  "start": 41.316,
+  "end": 41.603
+ },
+ {
+  "word": "his",
+  "start": 41.643,
+  "end": 41.834
+ },
+ {
+  "word": "boat",
+  "start": 41.874,
+  "end": 42.113
+ },
+ {
+  "word": "ashore.",
+  "start": 42.153,
+  "end": 42.535
+ },
+ {
+  "word": "It",
+  "start": 42.535,
+  "end": 42.659
+ },
+ {
+  "word": "was",
+  "start": 42.699,
+  "end": 42.865
+ },
+ {
+  "word": "like",
+  "start": 42.905,
+  "end": 43.112
+ },
+ {
+  "word": "pulling",
+  "start": 43.152,
+  "end": 43.483
+ },
+ {
+  "word": "a",
+  "start": 43.523,
+  "end": 43.606
+ },
+ {
+  "word": "bathtub",
+  "start": 43.646,
+  "end": 43.977
+ },
+ {
+  "word": "plug,",
+  "start": 44.017,
+  "end": 44.265
+ },
+ {
+  "word": "except",
+  "start": 44.305,
+  "end": 44.595
+ },
+ {
+  "word": "the",
+  "start": 44.635,
+  "end": 44.8
+ },
+ {
+  "word": "tub",
+  "start": 44.84,
+  "end": 45.006
+ },
+ {
+  "word": "held",
+  "start": 45.046,
+  "end": 45.253
+ },
+ {
+  "word": "a",
+  "start": 45.293,
+  "end": 45.376
+ },
+ {
+  "word": "lake.",
+  "start": 45.416,
+  "end": 45.664
+ },
+ {
+  "word": "Then",
+  "start": 45.664,
+  "end": 45.86
+ },
+ {
+  "word": "the",
+  "start": 45.9,
+  "end": 46.057
+ },
+ {
+  "word": "Delcambre",
+  "start": 46.097,
+  "end": 46.488
+ },
+ {
+  "word": "Canal",
+  "start": 46.528,
+  "end": 46.763
+ },
+ {
+  "word": "reversed,",
+  "start": 46.803,
+  "end": 47.195
+ },
+ {
+  "word": "pouring",
+  "start": 47.235,
+  "end": 47.548
+ },
+ {
+  "word": "Gulf",
+  "start": 47.588,
+  "end": 47.784
+ },
+ {
+  "word": "salt",
+  "start": 47.824,
+  "end": 48.02
+ },
+ {
+  "word": "water",
+  "start": 48.06,
+  "end": 48.295
+ },
+ {
+  "word": "backwards",
+  "start": 48.335,
+  "end": 48.727
+ },
+ {
+  "word": "into",
+  "start": 48.767,
+  "end": 48.963
+ },
+ {
+  "word": "the",
+  "start": 49.003,
+  "end": 49.159
+ },
+ {
+  "word": "basin.",
+  "start": 49.199,
+  "end": 49.474
+ },
+ {
+  "word": "For",
+  "start": 49.474,
+  "end": 49.63
+ },
+ {
+  "word": "days,",
+  "start": 49.67,
+  "end": 49.905
+ },
+ {
+  "word": "Louisiana's",
+  "start": 49.945,
+  "end": 50.416
+ },
+ {
+  "word": "tallest",
+  "start": 50.456,
+  "end": 50.769
+ },
+ {
+  "word": "waterfall",
+  "start": 50.809,
+  "end": 51.201
+ },
+ {
+  "word": "thundered",
+  "start": 51.241,
+  "end": 51.633
+ },
+ {
+  "word": "down,",
+  "start": 51.673,
+  "end": 51.908
+ },
+ {
+  "word": "one",
+  "start": 51.948,
+  "end": 52.104
+ },
+ {
+  "word": "hundred",
+  "start": 52.144,
+  "end": 52.458
+ },
+ {
+  "word": "sixty-four",
+  "start": 52.498,
+  "end": 52.929
+ },
+ {
+  "word": "feet",
+  "start": 52.969,
+  "end": 53.165
+ },
+ {
+  "word": "high.",
+  "start": 53.205,
+  "end": 53.44
+ },
+ {
+  "word": "Air",
+  "start": 53.44,
+  "end": 53.621
+ },
+ {
+  "word": "blasted",
+  "start": 53.661,
+  "end": 54.022
+ },
+ {
+  "word": "from",
+  "start": 54.062,
+  "end": 54.288
+ },
+ {
+  "word": "mine",
+  "start": 54.328,
+  "end": 54.554
+ },
+ {
+  "word": "shafts",
+  "start": 54.594,
+  "end": 54.91
+ },
+ {
+  "word": "as",
+  "start": 54.95,
+  "end": 55.086
+ },
+ {
+  "word": "four-hundred-foot",
+  "start": 55.126,
+  "end": 55.939
+ },
+ {
+  "word": "geysers.",
+  "start": 55.979,
+  "end": 56.386
+ },
+ {
+  "word": "Incredibly,",
+  "start": 56.386,
+  "end": 57.234
+ },
+ {
+  "word": "nobody",
+  "start": 57.274,
+  "end": 57.768
+ },
+ {
+  "word": "died.",
+  "start": 57.808,
+  "end": 58.232
+ },
+ {
+  "word": "Days",
+  "start": 58.232,
+  "end": 58.46
+ },
+ {
+  "word": "later,",
+  "start": 58.5,
+  "end": 58.818
+ },
+ {
+  "word": "nine",
+  "start": 58.858,
+  "end": 59.086
+ },
+ {
+  "word": "sunken",
+  "start": 59.126,
+  "end": 59.444
+ },
+ {
+  "word": "barges",
+  "start": 59.484,
+  "end": 59.803
+ },
+ {
+  "word": "popped",
+  "start": 59.843,
+  "end": 60.161
+ },
+ {
+  "word": "up",
+  "start": 60.201,
+  "end": 60.337
+ },
+ {
+  "word": "like",
+  "start": 60.377,
+  "end": 60.605
+ },
+ {
+  "word": "iron",
+  "start": 60.645,
+  "end": 60.872
+ },
+ {
+  "word": "corks.",
+  "start": 60.912,
+  "end": 61.231
+ },
+ {
+  "word": "The",
+  "start": 61.231,
+  "end": 61.423
+ },
+ {
+  "word": "lake",
+  "start": 61.463,
+  "end": 61.704
+ },
+ {
+  "word": "refilled,",
+  "start": 61.744,
+  "end": 62.225
+ },
+ {
+  "word": "saltier",
+  "start": 62.265,
+  "end": 62.65
+ },
+ {
+  "word": "and",
+  "start": 62.69,
+  "end": 62.883
+ },
+ {
+  "word": "two",
+  "start": 62.923,
+  "end": 63.116
+ },
+ {
+  "word": "hundred",
+  "start": 63.156,
+  "end": 63.541
+ },
+ {
+  "word": "feet",
+  "start": 63.581,
+  "end": 63.821
+ },
+ {
+  "word": "deep.",
+  "start": 63.861,
+  "end": 64.15
+ },
+ {
+  "word": "Someone",
+  "start": 64.15,
+  "end": 64.543
+ },
+ {
+  "word": "had",
+  "start": 64.583,
+  "end": 64.78
+ },
+ {
+  "word": "pulled",
+  "start": 64.82,
+  "end": 65.164
+ },
+ {
+  "word": "its",
+  "start": 65.204,
+  "end": 65.4
+ },
+ {
+  "word": "plug.",
+  "start": 65.44,
+  "end": 65.735
+ }
+]

@@ -1,0 +1,154 @@
+{
+ "full_duration": 65.735292,
+ "sentence_sum_raw": 74.426666,
+ "scale": 0.8832223117450942,
+ "sentences": [
+  {
+   "sentence": "A drill poked one tiny hole, and an entire Louisiana lake vanished down it.",
+   "start": 0.0,
+   "end": 3.993,
+   "duration": 3.993,
+   "words": 14
+  },
+  {
+   "sentence": "On the twentieth of November, nineteen eighty, Lake Peigneur was shallow, freshwater, and only ten feet deep.",
+   "start": 3.993,
+   "end": 8.901,
+   "duration": 4.909,
+   "words": 17
+  },
+  {
+   "sentence": "Beneath it, miners had carved huge salt caverns, thirteen hundred feet underground.",
+   "start": 8.901,
+   "end": 12.868,
+   "duration": 3.966,
+   "words": 12
+  },
+  {
+   "sentence": "A Texaco rig was hunting oil beside Jefferson Island, right above those caverns.",
+   "start": 12.868,
+   "end": 16.651,
+   "duration": 3.783,
+   "words": 13
+  },
+  {
+   "sentence": "Its fourteen-inch drill stuck, then broke through into an old mine level.",
+   "start": 16.651,
+   "end": 20.042,
+   "duration": 3.391,
+   "words": 12
+  },
+  {
+   "sentence": "Fresh water rushed in, dissolving salt pillars and widening the hole hourly.",
+   "start": 20.042,
+   "end": 23.589,
+   "duration": 3.548,
+   "words": 12
+  },
+  {
+   "sentence": "Luckily, an electrician spotted the torrent below.",
+   "start": 23.589,
+   "end": 25.959,
+   "duration": 2.37,
+   "words": 7
+  },
+  {
+   "sentence": "Unluckily, the lake was draining itself.",
+   "start": 25.959,
+   "end": 28.094,
+   "duration": 2.135,
+   "words": 6
+  },
+  {
+   "sentence": "All fifty-five miners escaped through the only elevator, calmly, in turns.",
+   "start": 28.094,
+   "end": 31.668,
+   "duration": 3.574,
+   "words": 11
+  },
+  {
+   "sentence": "Above, a whirlpool opened, swallowing the drilling platform and eleven barges.",
+   "start": 31.668,
+   "end": 35.582,
+   "duration": 3.914,
+   "words": 11
+  },
+  {
+   "sentence": "It took a tugboat, trees, and sixty-five acres of land too.",
+   "start": 35.582,
+   "end": 38.737,
+   "duration": 3.155,
+   "words": 11
+  },
+  {
+   "sentence": "Seven rig workers fled in time.",
+   "start": 38.737,
+   "end": 40.662,
+   "duration": 1.925,
+   "words": 6
+  },
+  {
+   "sentence": "A fisherman raced his boat ashore.",
+   "start": 40.662,
+   "end": 42.535,
+   "duration": 1.873,
+   "words": 6
+  },
+  {
+   "sentence": "It was like pulling a bathtub plug, except the tub held a lake.",
+   "start": 42.535,
+   "end": 45.664,
+   "duration": 3.129,
+   "words": 13
+  },
+  {
+   "sentence": "Then the Delcambre Canal reversed, pouring Gulf salt water backwards into the basin.",
+   "start": 45.664,
+   "end": 49.474,
+   "duration": 3.809,
+   "words": 13
+  },
+  {
+   "sentence": "For days, Louisiana's tallest waterfall thundered down, one hundred sixty-four feet high.",
+   "start": 49.474,
+   "end": 53.44,
+   "duration": 3.966,
+   "words": 12
+  },
+  {
+   "sentence": "Air blasted from mine shafts as four-hundred-foot geysers.",
+   "start": 53.44,
+   "end": 56.386,
+   "duration": 2.946,
+   "words": 8
+  },
+  {
+   "sentence": "Incredibly, nobody died.",
+   "start": 56.386,
+   "end": 58.232,
+   "duration": 1.847,
+   "words": 3
+  },
+  {
+   "sentence": "Days later, nine sunken barges popped up like iron corks.",
+   "start": 58.232,
+   "end": 61.231,
+   "duration": 2.998,
+   "words": 10
+  },
+  {
+   "sentence": "The lake refilled, saltier and two hundred feet deep.",
+   "start": 61.231,
+   "end": 64.15,
+   "duration": 2.92,
+   "words": 9
+  },
+  {
+   "sentence": "Someone had pulled its plug.",
+   "start": 64.15,
+   "end": 65.735,
+   "duration": 1.585,
+   "words": 5
+  }
+ ]
+}
